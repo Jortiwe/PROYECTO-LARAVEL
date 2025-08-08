@@ -1,0 +1,96 @@
+body {
+    background: #f0f4f8;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    margin: 0;
+    flex-direction: column;
+    color: #333;
+    padding: 20px;
+    position: relative;
+}
+
+h1 {
+    margin-bottom: 30px;
+    font-weight: 700;
+    font-size: 2rem;
+    color: #2c3e50;
+    margin: 0;
+}
+
+form {
+    background: white;
+    padding: 40px 60px;
+    border-radius: 12px;
+    box-shadow: 0 6px 15px rgba(0,0,0,0.1);
+}
+
+button {
+    background: #3498db;
+    border: none;
+    color: white;
+    font-size: 1.25rem;
+    padding: 15px 40px;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+    font-weight: 600;
+    box-shadow: 0 4px 8px rgba(52,152,219,0.4);
+}
+
+.button-group {
+    display: flex;
+    justify-content: space-between; /* Separar botones a los extremos */
+    align-items: center;
+    width: 100%;
+    max-width: 600px; /* o el ancho que quieras */
+    margin-bottom: 20px;
+}
+
+.btn-primary {
+    background: #27ae60;
+    color: white;
+    padding: 15px 40px;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    font-weight: bold;
+    transition: background 0.3s;
+    font-size: 1.25rem;
+    box-shadow: 0 4px 8px rgba(39,174,96,0.4);
+}
+
+.btn-primary:hover {
+    background: #1e8449;
+}
+
+.btn-secondary {
+    background: #7f8c8d;
+    color: white;
+    padding: 10px 25px;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    font-weight: bold;
+    transition: background 0.3s;
+    z-index: 1000;
+    position: fixed;
+    top: 15px;
+    right: 20px;
+}
+
+.btn-secondary:hover {
+    background: #626d70;
+}
+
+.container-center {
+    height: 100vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;  
+    align-items: center;      
+    gap: 30px;
+    padding: 0 20px;
+}
